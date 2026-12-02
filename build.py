@@ -380,12 +380,12 @@ def get_projects_html():
         {
             "name": "Toyota Mothership",
             "img": "assets/img/toyota_mothership.png",
-            "video": "https://www.youtube.com/watch?v=1uyc7qnPXVY",
+            "video": "https://youtu.be/k3zuyvnPs4o",
             "desc": "The Toyota Mothership project aims to develop a versatile, general-purpose aerial robot designed to assist with transportation, communication networks, and disaster prevention.",
             "contrib": [
                 "Engineered a robust latent-centric pose estimation model for high-altitude aerial robots, leveraging IR and IMU sensor data to ensure reliability across diverse weather conditions."
             ],
-            "link": "https://www.youtube.com/watch?v=1uyc7qnPXVY"
+            "link": "https://youtu.be/k3zuyvnPs4o"
         },
         {
             "name": "Object-Oriented SLAM (OOI-SLAM)",
